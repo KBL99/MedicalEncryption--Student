@@ -1,0 +1,9 @@
+Patient ID: P-2024-001
+Name: John Smith
+Age: 45
+Gender: Male
+Diagnosis: Hypertension
+Medications: Lisinopril 10mg daily
+Allergies: Penicillin
+Lab Results: BP 130/85, Cholesterol 180
+Treatment Plan: Monitor BP weekly, follow up in 3 months
